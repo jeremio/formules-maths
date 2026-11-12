@@ -3,5 +3,5 @@ command = "pnpm build"
 publish = ".vitepress/dist"
 
 [build.environment]
-NODE_VERSION = "24"
+NODE_VERSION = "26"
 PNPM_VERSION = "12.11.2"
