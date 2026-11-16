@@ -42,3 +42,8 @@ pnpm preview   # sert le build
 ```
 
 Les fonctions sont des expressions JavaScript en `x` ; `sqrt`, `exp`, `ln`, `log10`, `sin`, `cos`, `tan`, `abs`, `PI` et `E` sont disponibles. Autres options : `horizontales`, `pi-x` (graduations en multiples de π/2), `pas-x`, `pas-y`, `hauteur`.
+
+## Licence
+
+- Le contenu (pages Markdown : formules, exemples, exercices, lexique) est sous licence [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENU) : réutilisation libre, y compris commerciale, en citant l'auteur.
+- Le code (configuration VitePress, composants, scripts) est sous [licence MIT](LICENSE).
